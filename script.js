@@ -501,14 +501,14 @@ document.addEventListener('DOMContentLoaded', function () {
     princessGroup.addEventListener('mouseleave', restoreTitle);
   }
 
-  /* Hover on CANAANISM: show "Motion Posters" in DingDong Irregular, same size */
+  /* Hover on CANAANISM: show "Branding" in DingDong Irregular, same size */
   const canaanismGroup = Array.from(document.querySelectorAll('.work-group')).find(function (a) {
     const span = a.querySelector('.work-item');
     return span && span.textContent.trim() === 'CANAANISM';
   });
   if (canaanismGroup && titleEl && !isMobileForTitle) {
     canaanismGroup.addEventListener('mouseenter', function () {
-      setSiteTitle('Motion Posters');
+      setSiteTitle('Branding');
     });
     canaanismGroup.addEventListener('mouseleave', restoreTitle);
   }
