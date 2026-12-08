@@ -474,6 +474,12 @@ body {
   margin-top: 0;
 }
 
+/* Wildflowers: קו הפרדה שחור בין תמונות kfulot (במקום הרווח הלבן) */
+.work-page-gallery-wildflowers .wildflowers-kfulot + .wildflowers-kfulot {
+  border-top: var(--work-page-separator-gap) solid #000;
+  margin-top: calc(-1 * var(--work-page-separator-gap));
+}
+
 /* Princess page: do not clip image 2 */
 .work-page-gallery-princess img:nth-child(2) {
   clip-path: none;
