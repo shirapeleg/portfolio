@@ -673,7 +673,9 @@ document.addEventListener('DOMContentLoaded', function () {
   const HOVER_BASE = 'hover/';
   const ACTIVE_HOVER_IMAGES = [];
   for (var hi = 1; hi <= 86; hi++) {
+    if (hi >= 1 && hi <= 8) continue; /* BLOCK – הוסר מהתיק */
     if (hi >= 35 && hi <= 42) continue;
+    if (hi >= 63 && hi <= 69) continue; /* STREET – הוסר מהתיק */
     if (hi >= 58 && hi <= 62) continue;
     if (hi === 77) continue;
     ACTIVE_HOVER_IMAGES.push(hi);
@@ -721,13 +723,11 @@ document.addEventListener('DOMContentLoaded', function () {
 
   /** מחזיר את עמוד העבודה לפי מספר תמונה (1–86) */
   function getPageForImageNum(num) {
-    if (num >= 1 && num <= 8) return 'block';
     if (num >= 9 && num <= 16) return 'wildflowers';
     if (num >= 17 && num <= 24) return 'princess';
     if (num >= 25 && num <= 34) return 'south-film-festival';
     if (num >= 43 && num <= 49) return 'canaanism';
     if (num >= 50 && num <= 57) return 'lucid-dreams';
-    if (num >= 63 && num <= 69) return 'street';
     if (num >= 70 && num <= 86) return 'i-think-hes-listening-to-us';
     return null;
   }
@@ -740,13 +740,11 @@ document.addEventListener('DOMContentLoaded', function () {
 
   /** סדר תמונות hover לכל עבודה (מספרי הקבצים בתיקיית hover) */
   var WORK_PAGE_HOVER_IMAGES = {
-    block: [1, 2, 3, 4, 5, 6, 7, 8],
     wildflowers: [9, 10, 11, 12, 13, 14, 15, 16],
     princess: [17, 18, 19, 20, 21, 22, 23, 24],
     'south-film-festival': [25, 26, 27, 28, 29, 30, 31, 32, 33, 34],
     canaanism: [43, 44, 45, 46, 47, 48, 49],
     'lucid-dreams': [50, 51, 52, 53, 54, 55, 56, 57],
-    street: [63, 64, 65, 66, 67, 68, 69],
     'i-think-hes-listening-to-us': [70, 71, 72, 73, 74, 75, 76, 78, 79, 80, 81, 82, 83, 84, 85, 86]
   };
 
